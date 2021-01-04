@@ -1,0 +1,1 @@
+webpack打包时检测语法规范eslint，以vue/cli-plugin-eslint为例，本地环境和生产环境需区分提升编译速度
